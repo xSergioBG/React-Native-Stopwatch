@@ -16,7 +16,7 @@
     "react-native-svg": "14.1.0"
   },
   "devDependencies": {
-    "@babel/core": "^7.29.7"
+    "@babel/core": "^7.29.16"
   },
   "private": true
 }
